@@ -1,0 +1,50 @@
+#include <stdio.h>
+
+int main() {
+    int n1, n2, n3;
+    int soma, subtracao, multiplicacao;
+    int divisao;
+
+    // Solicita os números
+    printf("Digite três números inteiros: ");
+    scanf("%d %d %d", &n1, &n2, &n3);
+
+    // Operações aritméticas usando variáveis
+    soma = n1 + n2 + n3;
+    subtracao = n1 - n2 - n3;
+    multiplicacao = n1 * n2 * n3;
+
+    if (n2 != 0 && n3 != 0)
+        divisao = n1 / n2 / n3;
+    else
+        divisao = 0; // valor simbólico, já que não existe divisão por zero
+
+    printf("\n=== Resultados Aritméticos ===\n");
+    printf("Soma: %d\n", soma);
+    printf("Subtracao: %d\n", subtracao);
+    printf("Multiplicacao: %d\n", multiplicacao);
+
+    if (n2 != 0 && n3 != 0)
+        printf("Divisao: %d\n", divisao);
+    else
+        printf("Divisao: impossivel (divisão por zero).\n");
+
+    // Operadores relacionais
+    printf("\n=== Resultados Relacionais ===\n");
+    printf("O primeiro número é maior que o segundo? %s\n", (n1 > n2) ? "SIM" : "NAO");
+    printf("O segundo número é menor que o terceiro? %s\n", (n2 < n3) ? "SIM" : "NAO");
+
+    // Operadores lógicos
+    printf("\n=== Resultados Lógicos ===\n");
+    printf("O primeiro número é positivo? %s\n", (n1 > 0) ? "SIM" : "NAO");
+    printf("O segundo número é par ou ímpar? %s\n", (n2 % 2 == 0) ? "PAR" : "IMPAR");
+
+    // Condição combinada
+    if (n1 > 0 && n2 % 2 == 0) {
+        printf("O primeiro número é positivo E o segundo é par.\n");
+    } else {
+        printf("Condições lógicas não atendidas.\n");
+    }
+
+    return 0;
+}
